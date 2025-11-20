@@ -1,0 +1,103 @@
+const BranchesData = {
+  headOffice: {
+    branchName: "Head Office",
+    country: "India",
+    city: "Hyderabad",
+    address: "Rethibowli, Hyderabad, India",
+    phone: "+91 9989732288",
+    whatsapp: "+91 9989732288",
+    fax: "+91 40 12345678",
+    email: "info@badarglobal.com",
+    services: ["Corporate Management", "Business Development", "Customer Support"],
+    languagesSpoken: ["English", "Hindi", "Telugu"],
+    socialMedia: {
+      facebook: "https://www.facebook.com/BadarGlobal",
+      twitter: "https://x.com/badarglobal",
+      linkedin: "https://www.linkedin.com/in/badar-global-90429438b/",
+      instagram: "https://www.instagram.com/badarglobalenterprises",
+    },
+    mapEmbedUrl: "https://www.google.com/maps/embed?pb=!1m13!1m8!1m3!1d7317.253428337363!2d78.422583!3d17.394917!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMTfCsDIzJzQxLjciTiA3OMKwMjUnMjEuMyJF!5e1!3m2!1sen!2sin!4v1761326686320!5m2!1sen!2sin",
+    workingHours: {
+      mondayToFriday: "9:00 AM - 5:00 PM",
+      saturday: "9:00 AM - 5:00 PM",
+      sunday: "Closed",
+    },
+  },
+
+  indiaBranch: {
+    branchName: "India Branch",
+    country: "India",
+    city: "Hyderabad",
+    address: "Salarjung Colony, Rethibowli, Hyderabad, Telangana - 500008",
+    phone: "+91 9989732288",
+    whatsapp: "+91 9989732288",
+    fax: "+91 40 87654321",
+    email: "info@badarglobal.com",
+    services: ["Sales", "Logistics", "Support"],
+    languagesSpoken: ["English", "Hindi", "Telugu"],
+    socialMedia: {
+    facebook: "https://www.facebook.com/BadarGlobal",
+      twitter: "https://x.com/badarglobal",
+      linkedin: "https://www.linkedin.com/in/badar-global-90429438b/",
+      instagram: "https://www.instagram.com/badarglobalenterprises",
+    },
+    mapEmbedUrl: "https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3658.6267201701066!2d78.4225833!3d17.394916699999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMTfCsDIzJzQxLjciTiA3OMKwMjUnMjEuMyJF!5e1!3m2!1sen!2sin!4v1760822586225!5m2!1sen!2sin",
+    workingHours: {
+      mondayToFriday: "9:00 AM - 5:00 PM",
+      saturday: "9:00 AM - 5:00 PM",
+      sunday: "Closed",
+    },
+  },
+
+  riyadhBranch: {
+    branchName: "Riyadh Branch",
+    country: "SAUDI ARABIA",
+    city: "Riyadh",
+    address: "Prince Abdulaziz Ibn Musaid Ibn Jalawi St, Al Murabba, Riyadh 12612, Saudi Arabia",
+    phone: "+966 530709823",
+    whatsapp: "+966 530709823",
+    fax: "+966 11 1234567",
+    email: "info@badarglobal.com",
+    services: ["Trading", "Corporate Relations", "Customer Service"],
+    languagesSpoken: ["Arabic", "English"],
+    socialMedia: {
+      facebook: "https://www.facebook.com/badarglobalenterprises",
+      twitter: "https://twitter.com/BadarGlobal",
+      linkedin: "https://www.linkedin.com/company/badar-global-enterprises",
+      instagram: "https://www.instagram.com/badarglobalenterprises/",
+    },
+    mapEmbedUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3483.853938465855!2d46.7030603!3d24.676226900000003!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e2f0453f2473895%3A0xefd1c10ee4ae1720!2sPrince%20Abdulaziz%20Ibn%20Musaid%20Ibn%20Jalawi%20St%2C%20Riyadh%20Saudi%20Arabia!5e1!3m2!1sen!2sin!4v1760822671400!5m2!1sen!2sin",
+    workingHours: {
+      sundayToThursday: "8:00 AM - 5:00 PM",
+      friday: "Closed",
+      saturday: "Closed",
+    },
+  },
+
+  dammamBranch: {
+    branchName: "Dammam Branch",
+    country: "SAUDI ARABIA",
+    city: "Dammam",
+    address: "King Abdulaziz Street, Dammam, Saudi Arabia",
+    phone: "+966 548322583",
+    whatsapp: "+966 548322583",
+    fax: "+966 13 7654321",
+    email: "info@badarglobal.com",
+    services: ["Import/Export", "Operations", "Distribution"],
+    languagesSpoken: ["Arabic", "English"],
+    socialMedia: {
+      facebook: "https://www.facebook.com/badarglobalenterprises",
+      twitter: "https://twitter.com/BadarGlobal",
+      linkedin: "https://www.linkedin.com/company/badar-global-enterprises",
+      instagram: "https://www.instagram.com/badarglobalenterprises/",
+    },
+    mapEmbedUrl: "https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3435.3895514537844!2d49.9608333!3d26.3575833!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMjbCsDIxJzI3LjMiTiA0OcKwNTcnMzkuMCJF!5e1!3m2!1sen!2sin!4v1760822747752!5m2!1sen!2sin",
+    workingHours: {
+      sundayToThursday: "8:00 AM - 5:00 PM",
+      friday: "Closed",
+      saturday: "Closed",
+    },
+  },
+};
+
+export default BranchesData;
