@@ -1,7 +1,6 @@
 // WhatWeDo.jsx
 import { HandPlatter, Ship , Cpu, FolderKanban , Globe, ShieldCheck, BarChart3 } from "lucide-react";
 import { Link } from "react-router-dom";
-import { motion } from "framer-motion";
 
 export default function WhatWeDo() {
   const services = [
